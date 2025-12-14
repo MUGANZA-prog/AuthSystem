@@ -1,5 +1,6 @@
 import Header from '@/src/components/Layouts/Header'
 import SideBar from '@/src/components/Layouts/sideBar'
+import Users from '@/src/components/Layouts/Users'
 import React from 'react'
 
 const DashboardPage = () => {
@@ -11,6 +12,9 @@ const DashboardPage = () => {
           <SideBar/>
           <div className='flex-1 flex flex-col overflow-hidden'>
             <Header/> 
+            <div className=' p-9 text-white'>
+              <Users/>
+            </div>
           </div>
         </div>
       </div>
