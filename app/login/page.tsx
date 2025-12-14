@@ -1,5 +1,5 @@
 import React from 'react'
-import Form from '@/src/components/form'
+import LoginForm from '@/src/components/LoginForm'
 import IMAGE from '@/src/components/images'
 import Link from 'next/link'
 
@@ -15,7 +15,7 @@ const RegisterPage = () => {
             <div className='sm:w-1/2 px-16'>
                 <h2 className=' font-bold text-2xl text-blue-400'>Login</h2>
                 <p className=' text-sm mt-4 text-blue-400'>Please! LogIn here.</p>
-                <Form email={false}/>
+                <LoginForm/>
 
                 
 
